@@ -1,0 +1,33 @@
+
+> finreport@1.0.0 build
+> next build
+
+  ▲ Next.js 14.2.35
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Skipping validation of types
+   Linting ...
+   Collecting page data ...
+   Generating static pages (0/7) ...
+   Generating static pages (1/7) 
+   Generating static pages (3/7) 
+   Generating static pages (5/7) 
+ ✓ Generating static pages (7/7)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /                                    113 kB          201 kB
+├ ○ /_not-found                          873 B          88.3 kB
+├ ○ /logs                                3.73 kB         150 kB
+├ ○ /mapping                             4.5 kB           92 kB
+└ ○ /upload                              5.57 kB         152 kB
++ First Load JS shared by all            87.5 kB
+  ├ chunks/117-1035b5c1cab7f31e.js       31.7 kB
+  ├ chunks/fd9d1056-91c43e371218826e.js  53.6 kB
+  └ other shared chunks (total)          2.09 kB
+
+
+○  (Static)  prerendered as static content
+
